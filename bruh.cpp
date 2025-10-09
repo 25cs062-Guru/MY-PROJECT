@@ -12,7 +12,7 @@ int main(){
         cout<<"YOU WILL LIVE LONGER!! HAIL JESUS!!"<<endl;
     else
         cout<<"YOU WILL DIE AT AN YOUNG AGE!!"<<endl<< "ASK FOR MERCY";
-
+        cout<<"hmm";
 
 
 
